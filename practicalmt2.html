@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StayCove - Hotel Booking</title>
+</head>
+
+<body>
+
+    <fieldset>
+        <h1>STAYCOVE | HOTEL BOOKING</h1>
+        <h2>RESERVE YOUR ROOM:</h2>
+
+        <form>
+            <table cellpadding="15" cellspacing="10">
+                <tr>
+                    <td>
+                        <label for="fullname">Full Name</label><br>
+                        <input type="text" id="fullname" name="fullname" size="35" placeholder="Enter your name"
+                            required>
+                    </td>
+                    <td>
+                        <label for="email">Email Address</label><br>
+                        <input type="email" id="email" name="email" size="35" placeholder="Enter your email" required>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="checkin">Check-in Date</label><br>
+                        <input type="date" id="checkin" name="checkin" required>
+                    </td>
+                    <td>
+                        <label for="room">Room Type</label><br>
+                        <select id="room" name="room">
+                            <option value="">Select Room</option>
+                            <option value="deluxe">Deluxe Room</option>
+                            <option value="single">Single Room</option>
+                            <option value="double">Double Room</option>
+                            <option value="suite">Suite Room</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="guests">Number of Guests</label><br>
+                        <input type="number" id="guests" name="guests" min="1" placeholder="Enter number of guests">
+                    </td>
+                    <td>
+                        <label for="requests">Special Requests</label><br>
+                        <textarea id="requests" name="requests" rows="3" cols="33"
+                            placeholder="Any special requirements?"></textarea>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="2">
+                        <br>
+                        <button type="submit">Book Room</button>
+                        &nbsp;&nbsp;&nbsp;&nbsp;
+                        <button type="reset">Reset</button>
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </fieldset>
+
+</body>
+
+</html>
