@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Navbar</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+/* Navbar */
+.navbar{
+    background:#222;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 25px;
+    position:relative;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+}
+
+.actions{
+    display:flex;
+    gap:20px;
+}
+
+.actions a{
+    color:white;
+    text-decoration:none;
+}
+
+/* Hide checkbox */
+#menu-toggle{
+    display:none;
+}
+
+/* Hamburger */
+.hamburger{
+    display:none;
+    font-size:30px;
+    cursor:pointer;
+    color:white;
+}
+
+/* Mobile Menu */
+.mobile-menu{
+    display:none;
+    background:#333;
+    width:100%;
+    position:absolute;
+    top:100%;
+    left:0;
+    padding:20px 0;
+}
+
+.mobile-menu a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    text-align:center;
+    padding:12px;
+    font-size:18px;
+}
+
+.mobile-menu a:hover{
+    background:#444;
+}
+
+/* Mobile */
+@media(max-width:768px){
+
+.nav-links{
+    display:none;
+}
+
+.hamburger{
+    display:block;
+}
+
+/* Show black box when clicked */
+#menu-toggle:checked ~ .mobile-menu{
+    display:block;
+}
+}
+
+.content{
+    padding:30px;
+}
+
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+
+<div class="logo">ShopEase</div>
+
+<ul class="nav-links">
+<li><a href="#">Home</a></li>
+<li><a href="#">Products</a></li>
+<li><a href="#">Categories</a></li>
+<li><a href="#">Deals</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+
+<input type="checkbox" id="menu-toggle">
+
+<label for="menu-toggle" class="hamburger">&#9776;</label>
+
+<div class="actions">
+<a href="#">🛒 Cart</a>
+<a href="#">Login</a>
+</div>
+
+<!-- Black Box -->
+<div class="mobile-menu">
+<a href="#">Home</a>
+<a href="#">Products</a>
+<a href="#">Categories</a>
+<a href="#">Deals</a>
+<a href="#">Contact</a>
+</div>
+
+</nav>
+
+<div class="content">
+<h1>Welcome to ShopEase!</h1>
+<p>Your one-stop destination for all shopping needs.</p>
+</div>
+<br><br>
+<hr>
+<footer style="text-align: center;">
+        <p><bold>Name: Sneha Mittal</bold></p>
+        <p><bold>Admission No.: 2026B15310005</bold></p>
+</footer>
+</body>
+</html>
